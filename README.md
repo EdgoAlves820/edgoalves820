@@ -1,107 +1,54 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header&text=Dev.+beginner&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Edgo+Alves+Monteiro;I'm+39+years+old;I'm+from+Brazil,+SE;I+study+Systems+Analysis+and+Development+at+UNINTER;Welcome!+:%29)](https://git.io/typing-svg)
-
-## Fala manitos(as) 👋 hosts do mundo da Programação!
-
-- 💼 Atualmente trabalho na área de Segurança Patrimonial há mais de 15 anos;
-- 🔰 Buscando novos desafios na área de TI;
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas (ADS) pela UNINTER;
-<!-- 🖥️ Cursando Front-End pela Oracle + Alura; -->
-
-<br>
-
-<div>
-  
-## • 📊 Stats and Activity
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:7A0000,100:E10600&height=120&section=header&text=DevFeraBoy&fontSize=32&fontColor=fff&animation=twinkling&fontAlignY=35" alt="DevFeraBoy"/>
 
 <div align="center">
-    <p>
-      <a href="https://github.com/EdgoAlves820/github-readme-streak-stats">
-      <!-- Use https://streak-stats.demolab.com or self-host with your own Vercel app - visit https://git.io/streak-stats for instructions -->
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="EdgoAlves820 streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=EdgoAlves820&theme=blueberry&hide_border=true&short_numbers=true"/>
-      </a>
-      <p>🔥 Get streak stats for your profile at <a href="https://streak-stats.demolab.com">git.io/streak-stats</a></p>
-    </p>
+<img src="https://readme-typing-svg.demolab.com/?color=E10600&size=28&center=true&vCenter=true&width=900&lines=Hi%2C+my+name+is+Edgo+Alves+Monteiro;Web+Developer+in+training;Studying+Systems+Analysis+and+Development;Welcome+to+my+GitHub!" alt="Edgo Alves Monteiro, Web Developer in training, studying Systems Analysis and Development"/>
 </div>
 
-<br>
+## • Hi there 👋
 
-## • 💻 GitHub Profile Stats
+💼 I have worked in asset protection / physical security for over 15 years;<br/>
+🔰 Looking for new challenges in IT and web development;<br/>
+🎓 Studying Systems Analysis and Development (ADS) at UNINTER, Brazil;<br/>
+🌐 I build professional websites for businesses and freelancers;<br/>
+🇧🇷 Based in Sergipe, Brazil — native Portuguese speaker.<br/>
+
+## • 🚀 Featured Projects
+
+<strong><a href="https://devferaboy.vercel.app/">DevFeraBoy</a></strong> — my website-creation site, with demo models and a service request form;<br/>
+<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/clonador-de-paginas-devferaboy-v1.0">Clonador de Páginas</a></strong> — downloads a public page with HTML, CSS, JavaScript, images and fonts for offline use;<br/>
+<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/central-do-pc-devferaboy-v1.0.1">Central do Pc</a></strong> — a panel for guided Windows diagnostics, cleanup and maintenance.
+
+## • 💻 Tech Stack
 
 <div align="center">
-
-| <a href="https://github.com/EdgoAlves820"><img align="center" src="https://github-stats-extended.vercel.app/api?username=EdgoAlves820&show_icons=true&include_all_commits=true&theme=blueberry" alt="EdgoAlves820 GitHub stats" /></a> | <a href="https://github.com/EdgoAlves820"><img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=EdgoAlves820&layout=compact&langs_count=4&theme=blueberry" alt="Top Langs" /></a> |
-| :---: | :---: |
-<p>👉🏾 Get stats for your profile at <a href="https://github-stats-extended.vercel.app/frontend/">github-stats-extended</a></p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,nodejs,angular,bootstrap,git,github&perline=11&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Java, Node.js, Angular, Bootstrap, Git e GitHub"/>
 </div>
 
-<br>
-
-## • 🏆 GitHub Profile Trophy
+## • 📊 GitHub Stats
 
 <div align="center">
-  
-  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=EdgoAlves820&include_all_commits=true&count_private=true&theme=dracula&row=2&no-bg=true&column=8&margin-w=20&margin-h=20" alt="GitHub Trophies" />
-  
+<img src="https://github-stats-extended.vercel.app/api?username=EdgoAlves820&show_icons=true&include_all_commits=true&bg_color=0D0D0D&title_color=FF2A2A&text_color=FFFFFF&icon_color=FF2A2A&hide_border=true" alt="Estatísticas do GitHub de EdgoAlves820"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EdgoAlves820&layout=compact&langs_count=4&bg_color=0D0D0D&title_color=FF2A2A&text_color=FFFFFF&icon_color=FF2A2A&hide_border=true" alt="Linguagens mais usadas por EdgoAlves820"/>
+<img src="https://streak-stats.demolab.com/?user=EdgoAlves820&background=0D0D0D&border=0D0D0D&stroke=333333&ring=FF2A2A&fire=FF2A2A&currStreakNum=FF2A2A&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=D9D9D9&dates=AAAAAA&hide_border=true&short_numbers=true" alt="Sequência de contribuições de EdgoAlves820"/>
 </div>
 
-<br>
-
-## • Basic Knowledge
-
-<div>
-  <code><img height="40" alt="html5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg"></code>
-  <code><img height="40" alt="css3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg"></code>
-  <code><img height="40" alt="javascript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
-  <code><img height="40" alt="python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
-  <code><img height="40" alt="java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></code>
-  <code><img height="40" alt="nodejs" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"></code>
-  <code><img height="40" alt="typescript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"></code>
-  <code><img height="40" alt="angular" src="https://angular.io/assets/images/logos/angular/angular.svg"></code>
-  <code><img height="40" alt="bootstrap" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg"></code>
-  <code><img height="40" alt="git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></code>
-  <code><img height="40" alt="github" src="https://user-images.githubusercontent.com/107283708/176740466-4f060c8e-32cd-4b8f-86b8-90338859fcb4.png"></code>
-</div>
-
-<br>
-
-## • My Networks
-
-<div>
-  <a href="https://www.linkedin.com/in/edgo820" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/EdgoAlves820" target="_blank"><img src="https://img.shields.io/badge/GitHub-%2324292e.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:edgoalves820@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-</div>
-
-<br>
-
-## • Tools
-
-<div>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code"></a>
-  <a href="https://www.sublimetext.com/" target="_blank"><img src="https://img.shields.io/badge/Sublime_Text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important" alt="Sublime Text"></a>
-  <a href="https://www.jetbrains.com/pycharm/" target="_blank"><img src="https://img.shields.io/badge/PyCharm-000000.svg?style=for-the-badge&logo=PyCharm&logoColor=white" alt="PyCharm"></a>
-  <a href="https://www.eclipse.org/downloads/" target="_blank"><img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse"></a>
-  <a href="https://www.jetbrains.com/idea/" target="_blank"><img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=IntelliJ-IDEA&logoColor=white" alt="IntelliJ IDEA"></a>
-  <a href="http://lite.acad.univali.br/portugol/" target="_blank"><img src="https://img.shields.io/badge/Portugol_Studio-yellow?style=for-the-badge&logo=portugol-studio&logoColor=white" alt="Portugol Studio"></a>
-</div>
-
-<br>
+## • 🏆 Trophies
 
 <div align="center">
-  
-  <img src="https://raw.githubusercontent.com/EdgoAlves820/EdgoAlves820/output/github-snake-dark.svg" alt="Snake Animation" />
+<img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=EdgoAlves820&include_all_commits=true&count_private=true&theme=radical&row=2&no-bg=true&column=8&margin-w=20&margin-h=20" alt="Troféus do GitHub de EdgoAlves820"/>
 </div>
 
-<br>
+<div aling="center">
+<img src="https://raw.githubusercontent.com/EdgoAlves820/EdgoAlves820/output/github-snake-dark.svg" alt="Animação da cobrinha nas contribuições do GitHub"/>
+<div/>
+
+## • 🔗 Connect with me
 
 <div align="center">
-  
-  <p><b>Visitors Count:</b></p>
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEdgoAlves820%2FEdgoAlves820&label=VISITORS&labelColor=ff0000&countColor=%230A0209" alt="Visitors Count" />
+<a href="https://devferaboy.vercel.app/"><img src="https://img.shields.io/badge/Site-DevFeraBoy-E10600?style=for-the-badge&logo=vercel&logoColor=white" alt="Site DevFeraBoy"/></a>
+<a href="https://www.linkedin.com/in/edgo820"><img src="https://img.shields.io/badge/-LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/edgo_alves/"><img src="https://img.shields.io/badge/-Instagram-E10600?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:devferaboy@proton.me"><img src="https://img.shields.io/badge/-E--mail-111111?style=for-the-badge&logo=protonmail&logoColor=white" alt="E-mail"/></a>
 </div>
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E10600,45:7A0000,100:0D0D0D&height=120&section=footer" alt=""/>
