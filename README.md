@@ -7,7 +7,7 @@
 ## • Hi there 👋
 
 💼 I have worked in asset protection / physical security for over 15 years;<br/>
-🔰 Looking for new challenges in IT and web development;<br/>
+🔰 Web developer in training, building real projects and tools;<br/>
 🎓 Studying Systems Analysis and Development (ADS) at UNINTER, Brazil;<br/>
 🌐 I build professional websites for businesses and freelancers;<br/>
 🇧🇷 Based in Sergipe, Brazil — native Portuguese speaker.<br/>
@@ -15,16 +15,17 @@
 ## • 🚀 Featured Projects
 
 <strong><a href="https://github.com/EdgoAlves820/linkseguro">LinkSeguro</a></strong> — check a link before you click, pay or share your data: honest risk signals in plain language, running locally with strong anti-SSRF protection;<br/>
-<strong><a href="https://github.com/EdgoAlves820/devguard-auditoria">DevGuard Auditoria</a></strong> — passive security and SEO audit tool with a plain-language report in Portuguese, English and Spanish;<br/>
+<strong><a href="https://github.com/EdgoAlves820/devguard-auditoria">DevGuard Auditoria</a></strong> — passive security, trust and SEO audit tool with a plain-language report in Portuguese, English and Spanish;<br/>
+<strong><a href="https://github.com/EdgoAlves820/conselho-fera">Conselho Fera</a></strong> — local multi-AI orchestrator: free providers with roles, a judge and fallback, zero dependencies, keys only in your own .env;<br/>
 <strong><a href="https://devferaboy.vercel.app/">DevFeraBoy</a></strong> — my website-creation site, with demo models and a service request form;<br/>
-<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/clonador-de-paginas-devferaboy-v1.0">Clonador de Páginas</a></strong> — downloads a public page with HTML, CSS, JavaScript, images and fonts for offline use;<br/>
-<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/central-do-pc-devferaboy-v1.1.1">Central do Pc</a></strong> — a panel for guided Windows diagnostics, cleanup and maintenance;<br/>
-<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/MeAtende-AI">MeAtende AI</a></strong> — clinic WhatsApp attendant with a static demo and a local Node/Express/Prisma/SQLite backend (login, roles, audit log, agenda rules); external integrations in sandbox.
+<strong><a href="https://github.com/EdgoAlves820/meus-portfolios">Clonador de Páginas + Central do Pc</a></strong> — download a public page for offline use, and a panel for guided Windows diagnostics, cleanup and maintenance.
 
 ## • 💻 Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,nodejs,angular,bootstrap,git,github&perline=11&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Java, Node.js, Angular, Bootstrap, Git e GitHub"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap,git,github&perline=7&theme=dark" alt="HTML, CSS, JavaScript, Python, Bootstrap, Git e GitHub"/>
+<br/>
+🌱 Currently learning: Node.js and back-end fundamentals.
 </div>
 
 ## • 📊 GitHub Stats
