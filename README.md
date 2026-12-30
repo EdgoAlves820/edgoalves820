@@ -18,7 +18,7 @@
 <strong><a href="https://github.com/EdgoAlves820/devguard-auditoria">DevGuard Auditoria</a></strong> — passive security and SEO audit tool with a plain-language report in Portuguese, English and Spanish;<br/>
 <strong><a href="https://devferaboy.vercel.app/">DevFeraBoy</a></strong> — my website-creation site, with demo models and a service request form;<br/>
 <strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/clonador-de-paginas-devferaboy-v1.0">Clonador de Páginas</a></strong> — downloads a public page with HTML, CSS, JavaScript, images and fonts for offline use;<br/>
-<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/central-do-pc-devferaboy-v1.0.1">Central do Pc</a></strong> — a panel for guided Windows diagnostics, cleanup and maintenance;<br/>
+<strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/central-do-pc-devferaboy-v1.1.1">Central do Pc</a></strong> — a panel for guided Windows diagnostics, cleanup and maintenance;<br/>
 <strong><a href="https://github.com/EdgoAlves820/meus-portfolios/tree/main/MeAtende-AI">MeAtende AI</a></strong> — clinic WhatsApp attendant with a static demo and a local Node/Express/Prisma/SQLite backend (login, roles, audit log, agenda rules); external integrations in sandbox.
 
 ## • 💻 Tech Stack
