@@ -41,9 +41,9 @@
 <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=EdgoAlves820&include_all_commits=true&count_private=true&theme=radical&row=2&no-bg=true&column=8&margin-w=20&margin-h=20" alt="Troféus do GitHub de EdgoAlves820"/>
 </div>
 
-<div aling="center">
+<div align="center">
 <img src="https://raw.githubusercontent.com/EdgoAlves820/EdgoAlves820/output/github-snake-dark.svg" alt="Animação da cobrinha nas contribuições do GitHub"/>
-<div/>
+</div>
 
 ## • 🔗 Connect with me
 
